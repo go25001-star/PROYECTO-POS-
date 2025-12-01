@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Marcos\\OneDrive\\Desktop\\Proyecto POS - copia\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1AD16B58-403D-4191-AF84-4DEA7D416B77}|Proyecto POS\\Proyecto POS.csproj|c:\\users\\marcos\\onedrive\\desktop\\proyecto pos - copia\\proyecto pos\\capa_datos\\productodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AD16B58-403D-4191-AF84-4DEA7D416B77}|Proyecto POS\\Proyecto POS.csproj|solutionrelative:proyecto pos\\capa_datos\\productodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AD16B58-403D-4191-AF84-4DEA7D416B77}|Proyecto POS\\Proyecto POS.csproj|c:\\users\\marcos\\onedrive\\desktop\\proyecto pos - copia\\proyecto pos\\capa_presentacion\\frmregistrarventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1AD16B58-403D-4191-AF84-4DEA7D416B77}|Proyecto POS\\Proyecto POS.csproj|solutionrelative:proyecto pos\\capa_presentacion\\frmregistrarventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AD16B58-403D-4191-AF84-4DEA7D416B77}|Proyecto POS\\Proyecto POS.csproj|c:\\users\\marcos\\onedrive\\desktop\\proyecto pos - copia\\proyecto pos\\capa_presentacion\\frmregistrarventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AD16B58-403D-4191-AF84-4DEA7D416B77}|Proyecto POS\\Proyecto POS.csproj|solutionrelative:proyecto pos\\capa_presentacion\\frmregistrarventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmRegistrarVenta.cs",
+              "DocumentMoniker": "C:\\Users\\Marcos\\OneDrive\\Desktop\\Proyecto POS - copia\\Proyecto POS\\Capa_presentacion\\frmRegistrarVenta.cs",
+              "RelativeDocumentMoniker": "Proyecto POS\\Capa_presentacion\\frmRegistrarVenta.cs",
+              "ToolTip": "C:\\Users\\Marcos\\OneDrive\\Desktop\\Proyecto POS - copia\\Proyecto POS\\Capa_presentacion\\frmRegistrarVenta.cs",
+              "RelativeToolTip": "Proyecto POS\\Capa_presentacion\\frmRegistrarVenta.cs",
+              "ViewState": "AgIAAEgBAAAAAAAAAAAiwEwBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T22:43:32.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmRegistrarVenta.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Marcos\\OneDrive\\Desktop\\Proyecto POS - copia\\Proyecto POS\\Capa_presentacion\\frmRegistrarVenta.cs",
+              "RelativeDocumentMoniker": "Proyecto POS\\Capa_presentacion\\frmRegistrarVenta.cs",
+              "ToolTip": "C:\\Users\\Marcos\\OneDrive\\Desktop\\Proyecto POS - copia\\Proyecto POS\\Capa_presentacion\\frmRegistrarVenta.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Proyecto POS\\Capa_presentacion\\frmRegistrarVenta.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T22:04:46.523Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductoDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Marcos\\OneDrive\\Desktop\\Proyecto POS - copia\\Proyecto POS\\Capa_datos\\ProductoDAL.cs",
+              "RelativeDocumentMoniker": "Proyecto POS\\Capa_datos\\ProductoDAL.cs",
+              "ToolTip": "C:\\Users\\Marcos\\OneDrive\\Desktop\\Proyecto POS - copia\\Proyecto POS\\Capa_datos\\ProductoDAL.cs",
+              "RelativeToolTip": "Proyecto POS\\Capa_datos\\ProductoDAL.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAcwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T23:08:25.715Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

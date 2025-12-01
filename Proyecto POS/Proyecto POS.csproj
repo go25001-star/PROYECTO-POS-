@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{1AD16B58-403D-4191-AF84-4DEA7D416B77}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Proyecto_POS</RootNamespace>
+    <AssemblyName>Proyecto POS</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Capa_datos\CategoriaDAL.cs" />
+    <Compile Include="Capa_datos\Cliente_DAL.cs" />
+    <Compile Include="Capa_datos\Conexion_DB.cs" />
+    <Compile Include="Capa_datos\ProductoDAL.cs" />
+    <Compile Include="Capa_datos\Tipo_PagoDAL.cs" />
+    <Compile Include="Capa_datos\VentaDAL.cs" />
+    <Compile Include="Capa_entidades\Categoria.cs" />
+    <Compile Include="Capa_entidades\ClassProducto.cs" />
+    <Compile Include="Capa_entidades\ClassValidaciones.cs" />
+    <Compile Include="Capa_entidades\Clientes.cs" />
+    <Compile Include="Capa_entidades\Cliente_2.cs" />
+    <Compile Include="Capa_entidades\Detalle_Venta.cs" />
+    <Compile Include="Capa_entidades\Producto.cs" />
+    <Compile Include="Capa_entidades\Respuesta_Operacion.cs" />
+    <Compile Include="Capa_entidades\TipoPago.cs" />
+    <Compile Include="Capa_entidades\Venta.cs" />
+    <Compile Include="Capa_negocio\CategoriaBLL.cs" />
+    <Compile Include="Capa_negocio\Cliente_BLL.cs" />
+    <Compile Include="Capa_negocio\VentaBLL.cs" />
+    <Compile Include="Capa_presentacion\Eliminar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Capa_presentacion\Eliminar.Designer.cs">
+      <DependentUpon>Eliminar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Capa_presentacion\Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Capa_presentacion\Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Capa_presentacion\FORMULARI_CATEGORIAS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Capa_presentacion\FORMULARI_CATEGORIAS.Designer.cs">
+      <DependentUpon>FORMULARI_CATEGORIAS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Capa_presentacion\frmCategoria.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Capa_presentacion\frmCategoria.Designer.cs">
+      <DependentUpon>frmCategoria.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Capa_presentacion\frmClientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Capa_presentacion\frmClientes.Designer.cs">
+      <DependentUpon>frmClientes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Capa_presentacion\frmClientes_2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Capa_presentacion\frmClientes_2.Designer.cs">
+      <DependentUpon>frmClientes_2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Capa_presentacion\frmProductos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Capa_presentacion\frmProductos.Designer.cs">
+      <DependentUpon>frmProductos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Capa_presentacion\frmPruevas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Capa_presentacion\frmPruevas.Designer.cs">
+      <DependentUpon>frmPruevas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Capa_presentacion\frmRegistrarVenta.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Capa_presentacion\frmRegistrarVenta.Designer.cs">
+      <DependentUpon>frmRegistrarVenta.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Capa_presentacion\Eliminar.resx">
+      <DependentUpon>Eliminar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Capa_presentacion\Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Capa_presentacion\FORMULARI_CATEGORIAS.resx">
+      <DependentUpon>FORMULARI_CATEGORIAS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Capa_presentacion\frmCategoria.resx">
+      <DependentUpon>frmCategoria.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Capa_presentacion\frmClientes.resx">
+      <DependentUpon>frmClientes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Capa_presentacion\frmClientes_2.resx">
+      <DependentUpon>frmClientes_2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Capa_presentacion\frmProductos.resx">
+      <DependentUpon>frmProductos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Capa_presentacion\frmPruevas.resx">
+      <DependentUpon>frmPruevas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Capa_presentacion\frmRegistrarVenta.resx">
+      <DependentUpon>frmRegistrarVenta.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Recursos\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

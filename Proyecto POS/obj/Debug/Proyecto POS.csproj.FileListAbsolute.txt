@@ -1,0 +1,64 @@
+C:\Users\jose6\Documents\Practicas C#\Proyecto POS\Proyecto POS\bin\Debug\Proyecto POS.exe.config
+C:\Users\jose6\Documents\Practicas C#\Proyecto POS\Proyecto POS\bin\Debug\Proyecto POS.exe
+C:\Users\jose6\Documents\Practicas C#\Proyecto POS\Proyecto POS\bin\Debug\Proyecto POS.pdb
+C:\Users\jose6\Documents\Practicas C#\Proyecto POS\Proyecto POS\obj\Debug\Proyecto POS.csproj.AssemblyReference.cache
+C:\Users\jose6\Documents\Practicas C#\Proyecto POS\Proyecto POS\obj\Debug\Proyecto_POS.MenuScript.resources
+C:\Users\jose6\Documents\Practicas C#\Proyecto POS\Proyecto POS\obj\Debug\Proyecto_POS.Properties.Resources.resources
+C:\Users\jose6\Documents\Practicas C#\Proyecto POS\Proyecto POS\obj\Debug\Proyecto POS.csproj.GenerateResource.cache
+C:\Users\jose6\Documents\Practicas C#\Proyecto POS\Proyecto POS\obj\Debug\Proyecto POS.csproj.CoreCompileInputs.cache
+C:\Users\jose6\Documents\Practicas C#\Proyecto POS\Proyecto POS\obj\Debug\Proyecto POS.exe
+C:\Users\jose6\Documents\Practicas C#\Proyecto POS\Proyecto POS\obj\Debug\Proyecto POS.pdb
+C:\Users\jose6\Documents\Practicas C#\Proyecto POS\Proyecto POS\obj\Debug\Proyecto POS.exe.config
+C:\Users\jose6\Documents\Practicas C#\Proyecto POS\Proyecto POS\Proyecto POS\bin\Debug\Proyecto POS.exe.config
+C:\Users\jose6\Documents\Practicas C#\Proyecto POS\Proyecto POS\Proyecto POS\bin\Debug\Proyecto POS.exe
+C:\Users\jose6\Documents\Practicas C#\Proyecto POS\Proyecto POS\Proyecto POS\bin\Debug\Proyecto POS.pdb
+C:\Users\jose6\Documents\Practicas C#\Proyecto POS\Proyecto POS\Proyecto POS\obj\Debug\Proyecto POS.csproj.AssemblyReference.cache
+C:\Users\jose6\Documents\Practicas C#\Proyecto POS\Proyecto POS\Proyecto POS\obj\Debug\Proyecto POS.exe.config
+C:\Users\jose6\Documents\Practicas C#\Proyecto POS\Proyecto POS\Proyecto POS\obj\Debug\Proyecto_POS.MenuScript.resources
+C:\Users\jose6\Documents\Practicas C#\Proyecto POS\Proyecto POS\Proyecto POS\obj\Debug\Proyecto_POS.Properties.Resources.resources
+C:\Users\jose6\Documents\Practicas C#\Proyecto POS\Proyecto POS\Proyecto POS\obj\Debug\Proyecto POS.csproj.GenerateResource.cache
+C:\Users\jose6\Documents\Practicas C#\Proyecto POS\Proyecto POS\Proyecto POS\obj\Debug\Proyecto POS.csproj.CoreCompileInputs.cache
+C:\Users\jose6\Documents\Practicas C#\Proyecto POS\Proyecto POS\Proyecto POS\obj\Debug\Proyecto POS.exe
+C:\Users\jose6\Documents\Practicas C#\Proyecto POS\Proyecto POS\Proyecto POS\obj\Debug\Proyecto POS.pdb
+C:\Users\jose6\Documents\Practicas C#\Proyecto POS\Proyecto POS\obj\Debug\Proyecto_POS.Capa_presentacion.frmProductos.resources
+C:\Users\jose6\Documents\Practicas C#\Proyecto POS\Proyecto POS\obj\Debug\Proyecto_POS.Capa_presentacion.frmClientes.resources
+C:\Users\jose6\Documents\Practicas C#\Proyecto POS\Proyecto POS\obj\Debug\Proyecto_POS.Capa_presentacion.frmClientes_2.resources
+C:\Users\jose6\Documents\Practicas C#\Proyecto POS\Proyecto POS\obj\Debug\Proyecto_POS.Capa_presentacion.frmCategoria.resources
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS\Proyecto POS\bin\Debug\Proyecto POS.exe.config
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS\Proyecto POS\bin\Debug\Proyecto POS.exe
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS\Proyecto POS\bin\Debug\Proyecto POS.pdb
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS\Proyecto POS\obj\Debug\Proyecto POS.csproj.AssemblyReference.cache
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS\Proyecto POS\obj\Debug\Proyecto_POS.Capa_presentacion.Eliminar_C.resources
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS\Proyecto POS\obj\Debug\Proyecto_POS.MenuScript.resources
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS\Proyecto POS\obj\Debug\Proyecto_POS.Capa_presentacion.CategoriaGestion.resources
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS\Proyecto POS\obj\Debug\Proyecto_POS.Capa_presentacion.frmCategoria.resources
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS\Proyecto POS\obj\Debug\Proyecto_POS.Capa_presentacion.frmClientes.resources
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS\Proyecto POS\obj\Debug\Proyecto_POS.Capa_presentacion.frmClientes_2.resources
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS\Proyecto POS\obj\Debug\Proyecto_POS.Capa_presentacion.frmProductos.resources
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS\Proyecto POS\obj\Debug\Proyecto_POS.Properties.Resources.resources
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS\Proyecto POS\obj\Debug\Proyecto POS.csproj.GenerateResource.cache
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS\Proyecto POS\obj\Debug\Proyecto POS.csproj.CoreCompileInputs.cache
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS\Proyecto POS\obj\Debug\Proyecto POS.exe
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS\Proyecto POS\obj\Debug\Proyecto POS.pdb
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS\Proyecto POS\obj\Debug\Proyecto POS.exe.config
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS\Proyecto POS\obj\Debug\Proyecto_POS.Capa_presentacion.productos.resources
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS\Proyecto POS\obj\Debug\Proyecto_POS.Capa_presentacion.PRUEVA.resources
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS - copia\Proyecto POS\bin\Debug\Proyecto POS.exe.config
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS - copia\Proyecto POS\bin\Debug\Proyecto POS.exe
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS - copia\Proyecto POS\bin\Debug\Proyecto POS.pdb
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS - copia\Proyecto POS\obj\Debug\Proyecto POS.csproj.AssemblyReference.cache
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS - copia\Proyecto POS\obj\Debug\Proyecto_POS.Capa_presentacion.Eliminar_C.resources
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS - copia\Proyecto POS\obj\Debug\Proyecto_POS.MenuScript.resources
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS - copia\Proyecto POS\obj\Debug\Proyecto_POS.Capa_presentacion.CategoriaGestion.resources
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS - copia\Proyecto POS\obj\Debug\Proyecto_POS.Capa_presentacion.frmCategoria.resources
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS - copia\Proyecto POS\obj\Debug\Proyecto_POS.Capa_presentacion.frmClientes.resources
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS - copia\Proyecto POS\obj\Debug\Proyecto_POS.Capa_presentacion.frmClientes_2.resources
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS - copia\Proyecto POS\obj\Debug\Proyecto_POS.Capa_presentacion.frmProductos.resources
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS - copia\Proyecto POS\obj\Debug\Proyecto_POS.Properties.Resources.resources
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS - copia\Proyecto POS\obj\Debug\Proyecto POS.csproj.GenerateResource.cache
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS - copia\Proyecto POS\obj\Debug\Proyecto POS.csproj.CoreCompileInputs.cache
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS - copia\Proyecto POS\obj\Debug\Proyecto POS.exe
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS - copia\Proyecto POS\obj\Debug\Proyecto POS.pdb
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS - copia\Proyecto POS\obj\Debug\Proyecto POS.exe.config
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS - copia\Proyecto POS\obj\Debug\Proyecto_POS.Capa_presentacion.frmPruevas.resources
+C:\Users\Marcos\OneDrive\Desktop\Proyecto POS - copia\Proyecto POS\obj\Debug\Proyecto_POS.Capa_presentacion.frmRegistrarVenta.resources
